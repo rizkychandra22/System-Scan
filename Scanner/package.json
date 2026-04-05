@@ -1,0 +1,28 @@
+{
+  "name": "compile-data",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run start:log",
+    "start:console": "node src/index.js",
+    "prepare:logs": "node -e \"require('node:fs').mkdirSync('logs', { recursive: true })\"",
+    "start:log": "npm run prepare:logs && node src/index.js >> logs/scanegg.out.log 2>> logs/scanegg.err.log",
+    "read:csv": "node src/read-csv.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "compile-data": "file:",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.0.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

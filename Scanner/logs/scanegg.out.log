@@ -1,0 +1,92 @@
+[ScanEgg] Target kirim ke: http://localhost:4000/api/scans/ingest
+[ScanEgg] day.csv dibaca 73 baris. Trigger: startup.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Monitor folder CSV aktif di C:\Node JS\ScanSystem\AppCamScan\excel.
+[Watcher] Mode realtime aktif. Perubahan day.csv akan otomatis dikirim ulang.
+[ScanEgg] Service aktif di port 3000. Folder CSV: C:\Node JS\ScanSystem\AppCamScan\excel
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 73 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: perubahan isi day.csv
+[ScanEgg] day.csv dibaca 68 baris. Trigger: perubahan isi day.csv.
+[ServerScan] day.csv terkirim (68 baris).
+[HealthCheck] Update CSV terdeteksi lagi. Sinkronisasi kembali normal.
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 68 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (68 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 68 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (68 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 68 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (68 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 68 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (68 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 68 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (68 baris).
+[Watcher] Deteksi perubahan CSV: perubahan isi day.csv
+[ScanEgg] day.csv dibaca 78 baris. Trigger: perubahan isi day.csv.
+[ServerScan] day.csv terkirim (78 baris).
+[HealthCheck] Update CSV terdeteksi lagi. Sinkronisasi kembali normal.
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 78 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (78 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 78 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (78 baris).
+[Watcher] Deteksi perubahan CSV: perubahan isi day.csv
+[ScanEgg] day.csv dibaca 73 baris. Trigger: perubahan isi day.csv.
+[ServerScan] day.csv terkirim (73 baris).
+[Watcher] Deteksi perubahan CSV: perubahan isi day.csv
+[ScanEgg] day.csv dibaca 83 baris. Trigger: perubahan isi day.csv.
+[ServerScan] day.csv terkirim (83 baris).
+[Watcher] Deteksi perubahan CSV: sinkronisasi berkala
+[ScanEgg] day.csv dibaca 83 baris. Trigger: sinkronisasi berkala.
+[ServerScan] day.csv terkirim (83 baris).

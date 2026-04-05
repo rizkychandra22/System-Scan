@@ -1,0 +1,23 @@
+{
+  "name": "serverscan",
+  "version": "1.0.0",
+  "description": "Server validasi data scan telur dari ScanEgg",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "npm run start:log",
+    "start:console": "node src/index.js",
+    "prepare:logs": "node --input-type=module -e \"import fs from 'node:fs'; fs.mkdirSync('logs', { recursive: true });\"",
+    "start:log": "npm run prepare:logs && node src/index.js >> logs/serverscan.out.log 2>> logs/serverscan.err.log",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "compile-data": "file:../ScanEgg",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
